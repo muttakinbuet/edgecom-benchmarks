@@ -1,7 +1,7 @@
 [
  {
   "edge":9904,
-  "coauthor":"Edward A. Fox",
+  "coauthor_node":911,
   "true":[
 
   ],
@@ -15,7 +15,7 @@
  },
  {
   "edge":17339,
-  "coauthor":"Zhaohui Zheng 0001",
+  "coauthor_node":1561,
   "true":[
    "CIKM",
    "SIGIR"
@@ -31,7 +31,7 @@
  },
  {
   "edge":17340,
-  "coauthor":"Haoying Fu",
+  "coauthor_node":1562,
   "true":[
    "CIKM",
    "ICCV",
@@ -50,7 +50,7 @@
  },
  {
   "edge":17341,
-  "coauthor":"Gordon Sun",
+  "coauthor_node":1563,
   "true":[
    "CIKM",
    "SIGIR"
@@ -66,7 +66,7 @@
  },
  {
   "edge":17342,
-  "coauthor":"C. Lee Giles",
+  "coauthor_node":1578,
   "true":[
    "CIKM",
    "SIGIR",
@@ -84,7 +84,7 @@
  },
  {
   "edge":17343,
-  "coauthor":"Xiang Ji 0001",
+  "coauthor_node":1646,
   "true":[
    "CIKM",
    "SIGIR"
@@ -101,7 +101,7 @@
  },
  {
   "edge":17344,
-  "coauthor":"Chris H. Q. Ding",
+  "coauthor_node":1765,
   "true":[
    "CIKM",
    "ICDM",
@@ -124,7 +124,7 @@
  },
  {
   "edge":17345,
-  "coauthor":"Xiangmin Zhang",
+  "coauthor_node":1946,
   "true":[
 
   ],
@@ -138,7 +138,7 @@
  },
  {
   "edge":17346,
-  "coauthor":"Hui Han 0001",
+  "coauthor_node":2340,
   "true":[
    "SIGIR"
   ],
@@ -154,7 +154,7 @@
  },
  {
   "edge":17347,
-  "coauthor":"Xiaofeng He",
+  "coauthor_node":2430,
   "true":[
    "CIKM",
    "ICDM",
@@ -177,7 +177,7 @@
  },
  {
   "edge":17348,
-  "coauthor":"Parry Husbands",
+  "coauthor_node":2431,
   "true":[
    "SDM",
    "SIGIR"
@@ -193,7 +193,7 @@
  },
  {
   "edge":17349,
-  "coauthor":"Horst D. Simon",
+  "coauthor_node":2432,
   "true":[
    "CIKM",
    "ICDM",
@@ -214,7 +214,7 @@
  },
  {
   "edge":17350,
-  "coauthor":"Eren Manavoglu",
+  "coauthor_node":2793,
   "true":[
    "SIGIR",
    "WWW"
@@ -231,7 +231,7 @@
  },
  {
   "edge":17351,
-  "coauthor":"Thomas F. Keefe",
+  "coauthor_node":4175,
   "true":[
 
   ],
@@ -245,7 +245,7 @@
  },
  {
   "edge":17352,
-  "coauthor":"Jesse L. Barlow",
+  "coauthor_node":6642,
   "true":[
    "ICCV",
    "ICML"
@@ -261,7 +261,7 @@
  },
  {
   "edge":17353,
-  "coauthor":"Ya Zhang 0002",
+  "coauthor_node":8311,
   "true":[
 
   ],
@@ -276,7 +276,7 @@
  },
  {
   "edge":17354,
-  "coauthor":"Rangachar Kasturi",
+  "coauthor_node":8754,
   "true":[
    "CVPR",
    "ECCV"
@@ -293,7 +293,7 @@
  },
  {
   "edge":17355,
-  "coauthor":"John Yen",
+  "coauthor_node":9934,
   "true":[
    "CIKM"
   ],
@@ -307,7 +307,7 @@
  },
  {
   "edge":17356,
-  "coauthor":"Ding Zhou",
+  "coauthor_node":12863,
   "true":[
    "CIKM",
    "ICML",
@@ -325,7 +325,7 @@
  },
  {
   "edge":17357,
-  "coauthor":"Zhenyue Zhang",
+  "coauthor_node":13172,
   "true":[
    "CVPR",
    "ICML",
@@ -343,7 +343,7 @@
  },
  {
   "edge":17358,
-  "coauthor":"Kostas Tsioutsiouliklis",
+  "coauthor_node":13184,
   "true":[
 
   ],
@@ -358,7 +358,7 @@
  },
  {
   "edge":17359,
-  "coauthor":"Wei Xu 0017",
+  "coauthor_node":15477,
   "true":[
 
   ],
@@ -372,7 +372,7 @@
  },
  {
   "edge":17360,
-  "coauthor":"Jia Li 0001",
+  "coauthor_node":15994,
   "true":[
    "ICML",
    "WWW"
@@ -389,7 +389,7 @@
  },
  {
   "edge":17361,
-  "coauthor":"Xin Yang",
+  "coauthor_node":16203,
   "true":[
    "ICML"
   ],
@@ -403,7 +403,7 @@
  },
  {
   "edge":17362,
-  "coauthor":"Ming Gu 0002",
+  "coauthor_node":17957,
   "true":[
    "CIKM",
    "ICDM",
@@ -421,7 +421,7 @@
  },
  {
   "edge":17363,
-  "coauthor":"Bing Li",
+  "coauthor_node":18625,
   "true":[
    "UAI"
   ],
@@ -435,7 +435,7 @@
  },
  {
   "edge":17364,
-  "coauthor":"Jin Hyeong Park",
+  "coauthor_node":21231,
   "true":[
    "CVPR",
    "ECCV"
@@ -452,7 +452,7 @@
  },
  {
   "edge":17365,
-  "coauthor":"Francesca Chiaromonte",
+  "coauthor_node":22910,
   "true":[
    "UAI"
   ],
@@ -466,7 +466,7 @@
  },
  {
   "edge":17366,
-  "coauthor":"Bingjun Sun",
+  "coauthor_node":23460,
   "true":[
    "CIKM"
   ],
@@ -480,7 +480,7 @@
  },
  {
   "edge":17367,
-  "coauthor":"Jing Wang 0049",
+  "coauthor_node":32589,
   "true":[
    "NIPS"
   ],

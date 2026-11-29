@@ -1,0 +1,74 @@
+[
+ {
+  "ground_truth": "CS-Areas venues",
+  "nodes": 34119,
+  "communities": 27,
+  "mean_size": 2063.1481481481483,
+  "coverage": 1.0,
+  "memberships_per_covered_node": 1.6326680148890647,
+  "conductance_median": 0.5077933788483834,
+  "conductance_mean": 0.5215970381820644,
+  "random_f1": 0.08191856281039386,
+  "random_onmi": 0.0
+ },
+ {
+  "ground_truth": "CS-Systems venues",
+  "nodes": 20124,
+  "communities": 25,
+  "mean_size": 1167.52,
+  "coverage": 1.0,
+  "memberships_per_covered_node": 1.4504074736632877,
+  "conductance_median": 0.567863754165124,
+  "conductance_mean": 0.5556509870867878,
+  "random_f1": 0.08636756025630127,
+  "random_onmi": 0.0
+ },
+ {
+  "ground_truth": "Random-30 venues",
+  "nodes": 21065,
+  "communities": 30,
+  "mean_size": 752.0333333333333,
+  "coverage": 1.0,
+  "memberships_per_covered_node": 1.0710182767624021,
+  "conductance_median": 0.3121458705245921,
+  "conductance_mean": 0.30553407403091914,
+  "random_f1": 0.05534792287187605,
+  "random_onmi": 0.0
+ },
+ {
+  "ground_truth": "CS-Areas institutions",
+  "nodes": 34119,
+  "communities": 85,
+  "mean_size": 401.29411764705884,
+  "coverage": 0.5136434244848911,
+  "memberships_per_covered_node": 1.9463623395149785,
+  "conductance_median": 0.7336041787579802,
+  "conductance_mean": 0.7290446614948571,
+  "random_f1": 0.04403710682190966,
+  "random_onmi": 0.0
+ },
+ {
+  "ground_truth": "Pat-G subclasses",
+  "nodes": 32512,
+  "communities": 30,
+  "mean_size": 1395.6,
+  "coverage": 1.0,
+  "memberships_per_covered_node": 1.2877706692913387,
+  "conductance_median": 0.36588718284502864,
+  "conductance_mean": 0.37179969089162423,
+  "random_f1": 0.06221778639195974,
+  "random_onmi": 0.0
+ },
+ {
+  "ground_truth": "Pat-G assignees",
+  "nodes": 32512,
+  "communities": 44,
+  "mean_size": 687.2045454545455,
+  "coverage": 0.6927595964566929,
+  "memberships_per_covered_node": 1.3424943391200106,
+  "conductance_median": 0.31850051517967204,
+  "conductance_mean": 0.34669687029225155,
+  "random_f1": 0.049307396849830966,
+  "random_onmi": 0.0
+ }
+]

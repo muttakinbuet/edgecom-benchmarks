@@ -136,7 +136,7 @@ def analyse(out_dir):
         return len(set().union(*(edge_venues[e] for e in inc[u]))) if inc[u] else 0
     candidates = [u for u in range(n) if 15 <= deg[u] <= 30]
     author = max(candidates, key=lambda u: (span(u), deg[u], -u))
-    results["author"] = {"node": int(author), "name": nodes["name"][author],
+    results["author"] = {"node": int(author),
                          "degree": int(deg[author]), "venues": span(author)}
     logger.info(f"case-study author: {results['author']}")
     out_dir = Path(out_dir)
@@ -149,7 +149,7 @@ def analyse(out_dir):
     for e in inc[author]:
         other = int(ei[1, e] if ei[0, e] == author else ei[0, e])
         ids = [int(p) for p in str(edges["paper_ids"][e]).split(";")]
-        rows.append({"edge": e, "coauthor": nodes["name"][other],
+        rows.append({"edge": e, "coauthor_node": other,
                      "true": sorted(venues[c] for c in edge_venues[e]),
                      **{f"{m}": venues[fits[m][2][fits[m][1][e]]] for m in fits},
                      **{f"{m}_correct": bool(fits[m][3][e]) for m in fits},
@@ -255,7 +255,7 @@ def plot(out_dir, fig_path):
         ax.scatter(*np.array([pos[u] for u in others]).T, s=14, color="white",
                    edgecolor=MUTED, linewidth=0.8, zorder=2)
         ax.scatter(*pos[author], s=60, color=INK, zorder=3)
-        ax.annotate(nodes["name"][author], pos[author], xytext=(0, -12),
+        ax.annotate("Author A", pos[author], xytext=(0, -12),
                     textcoords="offset points", ha="center", fontsize=6.5, zorder=4,
                     bbox=dict(boxstyle="round,pad=0.15", fc="white", ec="none", alpha=0.85))
         present = sorted({venues[fits[m][2][labels[e]]] for e in inc}, key=used.index)
@@ -264,7 +264,7 @@ def plot(out_dir, fig_path):
                   [f"{v}-like ({counts[v]})" for v in present], loc="upper center",
                   bbox_to_anchor=(0.5, 0.0), ncol=4, frameon=False, fontsize=6,
                   handlelength=1.5, columnspacing=1.2)
-        ax.set_title(f"({'cd'[i]}) {names[m]}\n{nodes['name'][author]}'s "
+        ax.set_title(f"({'cd'[i]}) {names[m]}\nAuthor A's "
                      f"{len(inc)} co-author edges by community", fontsize=7)
         ax.set_axis_off()
     fig.savefig(fig_path, bbox_inches="tight")

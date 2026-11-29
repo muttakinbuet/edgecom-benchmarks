@@ -1,0 +1,38 @@
+[
+ {
+  "ground_truth": "CS-Areas venues",
+  "structure_auc": 0.7633583785599677,
+  "text_auc": 0.9205290684163715,
+  "outside_auc": 0.8323631750219569
+ },
+ {
+  "ground_truth": "CS-Systems venues",
+  "structure_auc": 0.7833914654799574,
+  "text_auc": 0.9206398979658388,
+  "outside_auc": 0.8253758602052627
+ },
+ {
+  "ground_truth": "Random-30 venues",
+  "structure_auc": 0.7761444016997393,
+  "text_auc": 0.9665200756961391,
+  "outside_auc": 0.869486363284431
+ },
+ {
+  "ground_truth": "CS-Areas institutions",
+  "structure_auc": 0.7514706902663545,
+  "text_auc": 0.7733239179878167,
+  "outside_auc": 0.7448404431451721
+ },
+ {
+  "ground_truth": "Pat-G subclasses",
+  "structure_auc": 0.782137642300344,
+  "text_auc": 0.9502278366525199,
+  "outside_auc": 0.7096755910450845
+ },
+ {
+  "ground_truth": "Pat-G assignees",
+  "structure_auc": 0.8846722026791641,
+  "text_auc": 0.8877924468974506,
+  "outside_auc": 0.6884841544008844
+ }
+]
