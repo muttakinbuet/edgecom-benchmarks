@@ -116,7 +116,7 @@ encoder.
 | Variant screen, sensitivity | `src/variant_screen.py`, `src/sensitivity.py` | same scripts |
 | Case study, per-venue results | `src/case_study.py`, `src/per_community.py` | same scripts |
 | Ground-truth diagnostics and text-only clustering (Table 4), F1 decomposition | `src/review_analyses.py --stage ground_truths\|probes\|probes_more\|text_cluster\|f1_parts` | same script |
-| Per-paper random placebo for the tests (Table 9) | `src/paper_placebo.py` | same script |
+| Per-paper random placebo for the tests (Table 8) | `src/paper_placebo.py` | same script |
 | Protein complexes (limitations) | `src/yeast.py` | same script |
 
 The result files behind every table are in `results/` (JSON lines), so the
