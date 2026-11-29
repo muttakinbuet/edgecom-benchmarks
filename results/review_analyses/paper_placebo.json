@@ -1,0 +1,242 @@
+[
+ {
+  "subset": "cs_areas",
+  "seed": 0,
+  "variant": "real",
+  "homophily_z": 758.8107270388502,
+  "homophily_z_disjoint": 492.88975844099286,
+  "share_pairs_sharing_paper": 0.18495,
+  "alignment_z": 4851.457934939946,
+  "decision": "markbp"
+ },
+ {
+  "subset": "cs_areas",
+  "seed": 0,
+  "variant": "paper_random",
+  "homophily_z": 104.1507042073297,
+  "homophily_z_disjoint": 3.0884587433364956,
+  "share_pairs_sharing_paper": 0.18495,
+  "alignment_z": 308.4088565462599,
+  "decision": "markbp"
+ },
+ {
+  "subset": "cs_areas",
+  "seed": 1,
+  "variant": "real",
+  "homophily_z": 792.4493098358602,
+  "homophily_z_disjoint": 490.15153401457525,
+  "share_pairs_sharing_paper": 0.18416,
+  "alignment_z": 4982.32299116245,
+  "decision": "markbp"
+ },
+ {
+  "subset": "cs_areas",
+  "seed": 1,
+  "variant": "paper_random",
+  "homophily_z": 132.16643359006645,
+  "homophily_z_disjoint": 2.2572168819462983,
+  "share_pairs_sharing_paper": 0.18416,
+  "alignment_z": 344.844210503232,
+  "decision": "markbp"
+ },
+ {
+  "subset": "cs_areas",
+  "seed": 2,
+  "variant": "real",
+  "homophily_z": 800.8657953485904,
+  "homophily_z_disjoint": 514.5753439354393,
+  "share_pairs_sharing_paper": 0.183235,
+  "alignment_z": 4931.122466327618,
+  "decision": "markbp"
+ },
+ {
+  "subset": "cs_areas",
+  "seed": 2,
+  "variant": "paper_random",
+  "homophily_z": 110.89690285700442,
+  "homophily_z_disjoint": 3.7332169263690003,
+  "share_pairs_sharing_paper": 0.183235,
+  "alignment_z": 342.3773320275738,
+  "decision": "markbp"
+ },
+ {
+  "subset": "cs_systems",
+  "seed": 0,
+  "variant": "real",
+  "homophily_z": 660.3138038749806,
+  "homophily_z_disjoint": 401.2520658059072,
+  "share_pairs_sharing_paper": 0.191355,
+  "alignment_z": 2228.162192019835,
+  "decision": "markbp"
+ },
+ {
+  "subset": "cs_systems",
+  "seed": 0,
+  "variant": "paper_random",
+  "homophily_z": 135.127957388811,
+  "homophily_z_disjoint": 6.448361254002752,
+  "share_pairs_sharing_paper": 0.191355,
+  "alignment_z": 177.44598104254524,
+  "decision": "markbp"
+ },
+ {
+  "subset": "cs_systems",
+  "seed": 1,
+  "variant": "real",
+  "homophily_z": 652.0628931779489,
+  "homophily_z_disjoint": 380.544605560163,
+  "share_pairs_sharing_paper": 0.191585,
+  "alignment_z": 2391.1104861088575,
+  "decision": "markbp"
+ },
+ {
+  "subset": "cs_systems",
+  "seed": 1,
+  "variant": "paper_random",
+  "homophily_z": 84.06914016193832,
+  "homophily_z_disjoint": 3.328326039334646,
+  "share_pairs_sharing_paper": 0.191585,
+  "alignment_z": 191.25788168756148,
+  "decision": "markbp"
+ },
+ {
+  "subset": "cs_systems",
+  "seed": 2,
+  "variant": "real",
+  "homophily_z": 644.4816189453517,
+  "homophily_z_disjoint": 364.36444874863645,
+  "share_pairs_sharing_paper": 0.192715,
+  "alignment_z": 2409.4372502705605,
+  "decision": "markbp"
+ },
+ {
+  "subset": "cs_systems",
+  "seed": 2,
+  "variant": "paper_random",
+  "homophily_z": 115.8376394411346,
+  "homophily_z_disjoint": 2.581771784255978,
+  "share_pairs_sharing_paper": 0.192715,
+  "alignment_z": 191.6252867522468,
+  "decision": "markbp"
+ },
+ {
+  "subset": "random30",
+  "seed": 0,
+  "variant": "real",
+  "homophily_z": 822.7578805011582,
+  "homophily_z_disjoint": 440.64324641212596,
+  "share_pairs_sharing_paper": 0.265845,
+  "alignment_z": 1815.2903368722116,
+  "decision": "markbp"
+ },
+ {
+  "subset": "random30",
+  "seed": 0,
+  "variant": "paper_random",
+  "homophily_z": 160.77155659179982,
+  "homophily_z_disjoint": 4.082451280851171,
+  "share_pairs_sharing_paper": 0.265845,
+  "alignment_z": 210.84420601262977,
+  "decision": "markbp"
+ },
+ {
+  "subset": "random30",
+  "seed": 1,
+  "variant": "real",
+  "homophily_z": 826.5584889356,
+  "homophily_z_disjoint": 435.4928097313834,
+  "share_pairs_sharing_paper": 0.266395,
+  "alignment_z": 1787.9388312503354,
+  "decision": "markbp"
+ },
+ {
+  "subset": "random30",
+  "seed": 1,
+  "variant": "paper_random",
+  "homophily_z": 119.45907029814896,
+  "homophily_z_disjoint": 4.412535316998944,
+  "share_pairs_sharing_paper": 0.266395,
+  "alignment_z": 209.993927099845,
+  "decision": "markbp"
+ },
+ {
+  "subset": "random30",
+  "seed": 2,
+  "variant": "real",
+  "homophily_z": 837.0993896026556,
+  "homophily_z_disjoint": 470.5064823911619,
+  "share_pairs_sharing_paper": 0.26565,
+  "alignment_z": 1894.8919916470281,
+  "decision": "markbp"
+ },
+ {
+  "subset": "random30",
+  "seed": 2,
+  "variant": "paper_random",
+  "homophily_z": 108.50080333066968,
+  "homophily_z_disjoint": 5.285118736141226,
+  "share_pairs_sharing_paper": 0.26565,
+  "alignment_z": 223.82160903984402,
+  "decision": "markbp"
+ },
+ {
+  "subset": "pat_g",
+  "seed": 0,
+  "variant": "real",
+  "homophily_z": 1395.0772111836022,
+  "homophily_z_disjoint": 739.5046912423114,
+  "share_pairs_sharing_paper": 0.44201,
+  "alignment_z": 2550.580540914823,
+  "decision": "markbp"
+ },
+ {
+  "subset": "pat_g",
+  "seed": 0,
+  "variant": "paper_random",
+  "homophily_z": 260.762463066038,
+  "homophily_z_disjoint": 1.6194424085577055,
+  "share_pairs_sharing_paper": 0.44201,
+  "alignment_z": 346.3567838451512,
+  "decision": "markbp"
+ },
+ {
+  "subset": "pat_g",
+  "seed": 1,
+  "variant": "real",
+  "homophily_z": 1520.103130573297,
+  "homophily_z_disjoint": 833.923614748218,
+  "share_pairs_sharing_paper": 0.44414,
+  "alignment_z": 2830.025753329441,
+  "decision": "markbp"
+ },
+ {
+  "subset": "pat_g",
+  "seed": 1,
+  "variant": "paper_random",
+  "homophily_z": 366.16512011874516,
+  "homophily_z_disjoint": 4.707546183318402,
+  "share_pairs_sharing_paper": 0.44414,
+  "alignment_z": 369.2078720242834,
+  "decision": "markbp"
+ },
+ {
+  "subset": "pat_g",
+  "seed": 2,
+  "variant": "real",
+  "homophily_z": 1327.1672877881756,
+  "homophily_z_disjoint": 737.1036707025632,
+  "share_pairs_sharing_paper": 0.443005,
+  "alignment_z": 3177.391118960656,
+  "decision": "markbp"
+ },
+ {
+  "subset": "pat_g",
+  "seed": 2,
+  "variant": "paper_random",
+  "homophily_z": 306.6410219304726,
+  "homophily_z_disjoint": 2.9390616045943885,
+  "share_pairs_sharing_paper": 0.443005,
+  "alignment_z": 345.139226751364,
+  "decision": "markbp"
+ }
+]
