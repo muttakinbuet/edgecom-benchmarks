@@ -1,0 +1,32 @@
+[
+ {
+  "ground_truth": "CS-Areas venues",
+  "f1": 0.3080834760314221,
+  "onmi": 0.0
+ },
+ {
+  "ground_truth": "CS-Systems venues",
+  "f1": 0.29258899422843393,
+  "onmi": 0.003959217328246236
+ },
+ {
+  "ground_truth": "Random-30 venues",
+  "f1": 0.46993527650156386,
+  "onmi": 0.1749451033175148
+ },
+ {
+  "ground_truth": "CS-Areas institutions",
+  "f1": 0.08535583442486877,
+  "onmi": 0.0
+ },
+ {
+  "ground_truth": "Pat-G subclasses",
+  "f1": 0.368480373616429,
+  "onmi": 0.11611990063593576
+ },
+ {
+  "ground_truth": "Pat-G assignees",
+  "f1": 0.2097063504710539,
+  "onmi": 0.02805714146755232
+ }
+]

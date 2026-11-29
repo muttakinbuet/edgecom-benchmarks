@@ -16,8 +16,15 @@ Stages:
                  predicted and true venue sets of overlapping and of single-venue nodes
                  (predicted communities named by their best-matching venue).
 
+  probes_more    The same probes with the text reduced to 64 principal
+                 components (as many dimensions as the structure embedding),
+                 and with structure and text concatenated.
+  text_cluster   A text-only node baseline: k-means (K = number of
+                 communities) on each node's normalised mean edge feature
+                 (title + abstract), one community per node, seeds 0-2.
+
 Usage:
-    python src/review_analyses.py --stage ground_truths probes f1_parts
+    python src/review_analyses.py --stage ground_truths probes f1_parts probes_more text_cluster
 """
 
 import argparse
@@ -210,9 +217,51 @@ def f1_parts():
     return rows
 
 
+def probes_more():
+    from sklearn.decomposition import PCA
+    rows = []
+    for name, path in GROUND_TRUTHS.items():
+        n, ei, truth = load_subset(path)
+        nodes = eval_nodes(path)
+        nodes = nodes if nodes is not None else np.arange(n)
+        struct = node_structure(adjacency(n, ei))
+        text = node_text(n, ei, np.load(Path(path) / "edge_feats_title_abstract.npy"))
+        text64 = PCA(64, random_state=0).fit_transform(text)
+        row = {"ground_truth": name,
+               "text64_auc": probe(text64, truth, nodes),
+               "joint_auc": probe(np.hstack([struct, text]), truth, nodes)}
+        rows.append(row)
+        print(row, flush=True)
+    return rows
+
+
+def text_cluster():
+    from sklearn.cluster import KMeans
+    rows = []
+    for name, path in GROUND_TRUTHS.items():
+        n, ei, truth = load_subset(path)
+        nodes = eval_nodes(path)
+        x = node_text(n, ei, np.load(Path(path) / "edge_feats_title_abstract.npy"))
+        norm = np.linalg.norm(x, axis=1)
+        has = norm > 0
+        x = x[has] / norm[has, None]
+        res = []
+        for seed in range(3):
+            labels = KMeans(len(truth), n_init=3, random_state=seed).fit_predict(x)
+            member = np.zeros((n, len(truth)), dtype=bool)
+            member[np.flatnonzero(has), labels] = True
+            res.append(score(member, truth, n, nodes))
+        row = {"ground_truth": name,
+               "f1": float(np.mean([r["f1"] for r in res])),
+               "onmi": float(np.mean([r["onmi"] for r in res]))}
+        rows.append(row)
+        print(row, flush=True)
+    return rows
+
+
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--stage", nargs="+", choices=["ground_truths", "probes", "f1_parts"],
+    parser.add_argument("--stage", nargs="+", choices=["ground_truths", "probes", "f1_parts", "probes_more", "text_cluster"],
                         required=True)
     args = parser.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
