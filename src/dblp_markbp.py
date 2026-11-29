@@ -12,6 +12,8 @@ For each seed and edge-feature set of a benchmark subset, runs:
     markbp_autoin             markbp_auto; MarkBP encoder also gets node-averaged features
     markbp_autoin_shuffle     markbp_autoin with features permuted across edges
     markbp_autoin_check       markbp_autoin with the optional held-out check
+    markbp_autoin_nomarks     markbp_autoin ablation: feature-led start, no marks (lambda 0)
+    nocd_eagg_adj             NOCD with adjacency rows and averaged edge features as input
     nocd_gine / nocd_gat      NOCD with an edge-aware (GINE) / attention (GAT) encoder
     nocd_eagg                 NOCD with node features = mean incident edge features
     dynares                   official DynaResGCN encoder (-G, identity input)
@@ -133,10 +135,13 @@ def run_job(job):
         elif method.startswith("markbp_auto"):
             # EDGECOM_NOCD_CACHE=none disables the NOCD cache (for timing runs)
             cache = os.environ.get("EDGECOM_NOCD_CACHE", "data/cache/nocd_dblp")
+            nomarks = method.endswith("_nomarks")
             model = MarkBPAuto(k, seed=seed, cache_dir=None if cache == "none" else cache,
                                input_features=method.startswith("markbp_autoin"),
                                holdout_check=method.endswith("_check"),
-                               joint_init_seed=init_seed)
+                               joint_init_seed=init_seed,
+                               **({"mark_weight": 0.0, "feature_start_only": True}
+                                  if nomarks else {}))
             model.fit(n, ei, edge_features=feats)
             readouts["threshold"] = model.F > model.threshold
             readouts["edges"] = edge_readout(n, ei, model.edge_assignments(ei), k)
@@ -144,6 +149,12 @@ def run_job(job):
                      "joint_val": model.test["joint_val"], "holdout_z": model.test["holdout_z"],
                      "structure_val": model.test["structure_val"],
                      "choice": model.choice, "uses_features": model.uses_features}
+        elif method.removesuffix("_shuffle") == "nocd_eagg_adj":
+            model = OverlappingCommunityModel(k, seed=seed, refit=False, concat_adj=True,
+                                              init_seed=init_seed)
+            model.fit(n, ei, input_edge_features=feats)
+            readouts["threshold"] = model.F > model.threshold
+            readouts["edges"] = edge_readout(n, ei, model.edge_assignments(ei), k)
         else:
             if method == "nocd":
                 model = OverlappingCommunityModel(k, seed=seed, refit=False)

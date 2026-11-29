@@ -294,7 +294,7 @@ def subsets_table(frames, metric="f1"):
 VARIANTS = [("base", r"Feature-led, $\lambda = 1$ (earlier default)"),
             ("feat_l03", r"Feature-led, $\lambda = 0.3$"),
             ("feat_l01", r"Feature-led, $\lambda = 0.1$ (default)"),
-            ("l0", r"No marks, $\lambda = 0$ (NOCD + averaged features)"),
+            ("l0", r"Structure-grown, no marks (NOCD + averaged features)"),
             ("struct_first", r"Structure first, then marks, $\lambda = 1$"),
             ("struct_first_l03", r"Structure first, then marks, $\lambda = 0.3$"),
             ("uniform", r"Structure-led, $\lambda = 1$"),

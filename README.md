@@ -117,6 +117,7 @@ encoder.
 | Case study, per-venue results | `src/case_study.py`, `src/per_community.py` | same scripts |
 | Ground-truth diagnostics and text-only clustering (Table 4), F1 decomposition | `src/review_analyses.py --stage ground_truths\|probes\|probes_more\|text_cluster\|f1_parts` | same script |
 | Per-paper random placebo for the tests (Table 8) | `src/paper_placebo.py` | same script |
+| Ablations: no marks, adjacency + averaged text (Table 14) | `src/dblp_markbp.py --methods markbp_autoin_nomarks nocd_eagg_adj nocd_eagg_adj_shuffle` | results in `results/ablation_*.jsonl` |
 | Protein complexes (limitations) | `src/yeast.py` | same script |
 
 The result files behind every table are in `results/` (JSON lines), so the

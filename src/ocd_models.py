@@ -223,7 +223,8 @@ class OverlappingCommunityModel:
                  min_epochs: int = 100, learn_kappa: bool = False,
                  mark_model: str = "vmf", feature_clusters: Optional[int] = None,
                  coupled_init: str = "uniform", pretrain_epochs: int = 100,
-                 encoder: str = "gcn", mark_start: int = 100):
+                 encoder: str = "gcn", mark_start: int = 100,
+                 feature_start_only: bool = False, concat_adj: bool = False):
         self.k = num_communities
         self.hidden_dims = hidden_dims
         self.dropout = dropout
@@ -232,6 +233,10 @@ class OverlappingCommunityModel:
         self.epochs = epochs
         self.batch_size = batch_size
         self.mark_weight = mark_weight
+        # Ablations: the feature-led start without any mark term or coupling,
+        # and node inputs that keep the adjacency rows next to averaged features
+        self.feature_start_only = feature_start_only
+        self.concat_adj = concat_adj
         self.kappa = kappa
         self.patience = patience
         self.threshold = threshold
@@ -425,6 +430,8 @@ class OverlappingCommunityModel:
         # NOCD-G uses the adjacency rows as node features
         x = adj if node_features is None else torch.from_numpy(
             node_features.astype(np.float32))
+        if self.concat_adj and node_features is not None:
+            x = torch.cat([adj, x.to_sparse()], dim=1).coalesce()
         self._adj, self._x = adj, x
 
         if self.encoder_type == "gcn":
@@ -455,7 +462,7 @@ class OverlappingCommunityModel:
                                           num_nodes, self.dropout)
         params = [{"params": self.encoder.parameters(), "weight_decay": self.weight_decay}]
         use_marks = self.mark_weight > 0
-        if use_marks and self.mark_model == "coupled":
+        if (use_marks or self.feature_start_only) and self.mark_model == "coupled":
             train_feats = edge_features[train_idx]
             feats = torch.from_numpy(train_feats.astype(np.float32))
             self._fit_feature_clusters(train_feats, rng)
@@ -466,8 +473,9 @@ class OverlappingCommunityModel:
                     raise ValueError("feature-led init needs as many clusters as communities")
                 coupling0 = torch.log(0.9 * torch.eye(self.k) + 0.1 / m)
                 self._pretrain_to_feature_clusters(num_nodes, train_edges, feats, x, adj)
-            self.coupling = nn.Parameter(coupling0)
-            params.append({"params": [self.coupling], "weight_decay": 0.0})
+            if use_marks:
+                self.coupling = nn.Parameter(coupling0)
+                params.append({"params": [self.coupling], "weight_decay": 0.0})
         elif use_marks:
             train_feats = edge_features[train_idx]
             feats = torch.from_numpy(train_feats.astype(np.float32))
