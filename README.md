@@ -115,7 +115,8 @@ encoder.
 | Significance tests | | `src/significance.py` |
 | Variant screen, sensitivity | `src/variant_screen.py`, `src/sensitivity.py` | same scripts |
 | Case study, per-venue results | `src/case_study.py`, `src/per_community.py` | same scripts |
-| Protein complexes (appendix) | `src/yeast.py` | same script |
+| Ground-truth diagnostics (Table 4), F1 decomposition | `src/review_analyses.py --stage ground_truths\|probes\|f1_parts` | same script |
+| Protein complexes (limitations) | `src/yeast.py` | same script |
 
 The result files behind every table are in `results/` (JSON lines), so the
 tables can be regenerated without rerunning the experiments.
